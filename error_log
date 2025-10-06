@@ -1,0 +1,5 @@
+[14-Oct-2015 14:45:04 Etc/GMT] PHP Fatal error:  Call to a member function userdata() on a non-object in /home/serlinj8/public_html/tesis/application/views/includes/header.php on line 69
+[14-Oct-2015 15:55:00 Etc/GMT] PHP Fatal error:  Cannot redeclare class Inicio in /home/serlinj8/public_html/tesis/application/models/Inicio_model.php on line 20
+[17-Oct-2015 01:27:59 Etc/GMT] PHP Parse error:  syntax error, unexpected ',' in /home/serlinj8/public_html/tesis/application/controllers/Inicio.php on line 86
+[17-Oct-2015 20:21:58 Etc/GMT] PHP Parse error:  syntax error, unexpected ',' in /home/serlinj8/public_html/tesis/application/controllers/Inicio.php on line 115
+[17-Oct-2015 20:38:11 Etc/GMT] PHP Parse error:  syntax error, unexpected ',' in /home/serlinj8/public_html/tesis/application/controllers/Inicio.php on line 115
